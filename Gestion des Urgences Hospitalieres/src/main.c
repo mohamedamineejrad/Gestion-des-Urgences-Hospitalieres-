@@ -68,7 +68,7 @@ static void afficher_menu_principal(void) {
     printf(CYAN "+======================================================================+\n");
     printf("|              " BOLD "URGENCES HOSPITALIERES - SERVICE D'ACCUEIL" RESET CYAN "            |\n");
     printf("+======================================================================+\n");
-    printf("|  " GREEN "[1]" RESET CYAN " Patients & Fiches        |  " GREEN "[5]" RESET CYAN " Dossiers & Statistiques     |\n");
+    printf("|  " GREEN "[1]" RESET CYAN " Patients & Fiches          |  " GREEN "[5]" RESET CYAN " Dossiers & Statistiques     |\n");
     printf("|  " GREEN "[2]" RESET CYAN " Nouvelle Admission         |  " GREEN "[6]" RESET CYAN " Consulter Admissions        |\n");
     printf("|  " GREEN "[3]" RESET CYAN " File d'Attente (Priorite)  |  " GREEN "[7]" RESET CYAN " Docteurs & Ressources       |\n");
     printf("|  " GREEN "[4]" RESET CYAN " Prise en Charge & Examen   |  " YELLOW "[0]" RESET CYAN " Sauvegarder & Quitter       |\n");
